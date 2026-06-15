@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tecnología &amp; Aprendizaje — UNL 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- BARRA DE PROGRESO DE LECTURA -->
+<div id="progress-bar"></div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button id="lightbox-close" aria-label="Cerrar">&times;</button>
+  <img id="lightbox-img" src="" alt="" />
+  <p id="lightbox-caption"></p>
+</div>
+
+<!-- MENÚ MÓVIL -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a href="#concepto" class="mobile-link">Concepto</a></li>
+    <li><a href="#tic" class="mobile-link">TIC / TAC / TEP</a></li>
+    <li><a href="#aplicacion" class="mobile-link">Aplicación</a></li>
+    <li><a href="#ambientes" class="mobile-link">Ambientes</a></li>
+    <li><a href="#equipo" class="mobile-link">Equipo</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-text">COMUNIDAD</div>
+  <nav class="nav">
+    <span class="nav-logo">Tecnología &amp; Aprendizaje</span>
+    <ul class="nav-links">
+      <li><a href="#concepto">Concepto</a></li>
+      <li><a href="#tic">TIC / TAC / TEP</a></li>
+      <li><a href="#aplicacion">Aplicación</a></li>
+      <li><a href="#ambientes">Ambientes</a></li>
+      <li><a href="#equipo">Equipo</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Gestión de Tecnología Educativa &nbsp;&middot;&nbsp; UNL 2026</p>
+    <h1 class="hero-title">
+      ¿Cómo pueden las TIC<br />
+      <em>fortalecer</em> una comunidad<br />
+      académica?
+    </h1>
+    <p class="hero-sub">
+      Un análisis argumentado sobre tecnología, aprendizaje colaborativo<br />
+      y gestión de ambientes educativos en el siglo XXI.
+    </p>
+    <a href="#concepto" class="hero-cta">Explorar &darr;</a>
+  </div>
+
+</section>
+
+<!-- BANDA DE ESTADÍSTICAS -->
+<div class="stats-strip">
+  <div class="stats-grid">
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="91">0</div>
+      <div class="stat-label">de instituciones de Ed. Superior usan LMS</div>
+      <div class="stat-source">Herrera Barzallo et al., 2023</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="65">0</div>
+      <div class="stat-label">de docentes usan TIC como apoyo pedagógico</div>
+      <div class="stat-source">Santiago-Trujillo &amp; Garvich-Ormeño, 2024</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="3">0</div>
+      <div class="stat-label">niveles de integración tecnológica: TIC, TAC y TEP</div>
+      <div class="stat-source">Herrera Barzallo et al., 2023</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="40">0</div>
+      <div class="stat-label">de mejora en retención con aprendizaje colaborativo digital</div>
+      <div class="stat-source">Curay Carrera, 2022</div>
+    </div>
+  </div>
+</div>
+
+<!-- SECCIÓN 1: CONCEPTUALIZACIÓN -->
+<section class="section section--white" id="concepto">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">01</span>
+      <h2 class="section-title">Conceptualización de la<br /><em>Comunidad Académica</em></h2>
+    </div>
+
+    <div class="def-block">
+      <blockquote class="def-quote reveal">
+        "Los ambientes de aprendizaje no solo facilitan la transmisión de conocimientos, sino que también potencian la experiencia educativa al hacerla más dinámica, inclusiva y orientada al desarrollo integral de los estudiantes."
+        <cite>Vázquez Soto (2024, p. 43)</cite>
+      </blockquote>
+    </div>
+
+    <div class="cards-grid">
+      <div class="card card--green reveal">
+        <div class="card-icon">I.</div>
+        <h3>Definición</h3>
+        <p>Sistema social que comparte conocimiento, identidad y cultura institucional, dentro y fuera del aula.</p>
+        <ul class="card-list">
+          <li>Docentes, estudiantes e investigadores</li>
+          <li>Espacio físico y/o virtual</li>
+          <li>Propósito educativo común</li>
+          <li>Normas y valores compartidos</li>
+        </ul>
+      </div>
+
+      <div class="card card--navy reveal">
+        <div class="card-icon">II.</div>
+        <h3>Características</h3>
+        <ul class="card-list">
+          <li><strong>Interacción constante:</strong> diálogo horizontal entre miembros</li>
+          <li><strong>Identidad colectiva:</strong> sentido de pertenencia institucional</li>
+          <li><strong>Producción de conocimiento:</strong> docencia e investigación articuladas</li>
+          <li><strong>Diversidad de roles:</strong> funciones distintas por actor</li>
+        </ul>
+      </div>
+
+      <div class="card card--gold reveal">
+        <div class="card-icon">III.</div>
+        <h3>Funciones</h3>
+        <ul class="card-list">
+          <li><strong>Formativa:</strong> desarrollo del conocimiento disciplinar</li>
+          <li><strong>Investigativa:</strong> producción científica y cultural</li>
+          <li><strong>Social:</strong> vínculos entre institución y sociedad</li>
+          <li><strong>Crítica:</strong> reflexión sobre la realidad educativa</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- GALERÍA DE IMÁGENES -->
+    <div class="gallery-section">
+      <h3>Comunidad académica en imágenes</h3>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" data-caption="Trabajo colaborativo entre estudiantes universitarios">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80" alt="Estudiantes trabajando colaborativamente" loading="lazy" />
+          <div class="gallery-caption">Trabajo colaborativo entre pares</div>
+        </div>
+        <div class="gallery-item reveal" data-caption="Docente mediando el proceso de aprendizaje con tecnología">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&q=80" alt="Docente y tecnología en el aula" loading="lazy" />
+          <div class="gallery-caption">Mediación docente con tecnología</div>
+        </div>
+        <div class="gallery-item reveal" data-caption="Biblioteca universitaria: espacio de investigación y conocimiento">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&q=80" alt="Biblioteca universitaria" loading="lazy" />
+          <div class="gallery-caption">Biblioteca universitaria</div>
+        </div>
+        <div class="gallery-item reveal" data-caption="Laboratorio de informática en entorno educativo">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80" alt="Laboratorio de informática" loading="lazy" />
+          <div class="gallery-caption">Laboratorio de informática</div>
+        </div>
+        <div class="gallery-item reveal" data-caption="Aula virtual y aprendizaje en línea">
+          <img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=600&q=80" alt="Aprendizaje en línea" loading="lazy" />
+          <div class="gallery-caption">Entorno de aprendizaje virtual</div>
+        </div>
+        <div class="gallery-item reveal" data-caption="Investigación y producción de conocimiento científico">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80" alt="Investigación académica" loading="lazy" />
+          <div class="gallery-caption">Investigación académica</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 2: TIC / TAC / TEP -->
+<section class="section section--dark" id="tic">
+  <div class="container">
+    <div class="section-header section-header--light">
+      <span class="section-tag section-tag--light">02</span>
+      <h2 class="section-title">TIC, TAC y TEP:<br /><em>Más allá de la tecnología</em></h2>
+    </div>
+
+
+    <!-- TIMELINE -->
+    <div class="timeline">
+      <div class="timeline-track"></div>
+      <div class="timeline-item" data-tab="tic">
+        <div class="timeline-dot timeline-dot--tic">TIC</div>
+        <div class="timeline-label">Tecnologías de la<br />Información y Comunicación</div>
+      </div>
+      <div class="timeline-item" data-tab="tac">
+        <div class="timeline-dot timeline-dot--tac">TAC</div>
+        <div class="timeline-label">Tecnologías del<br />Aprendizaje y el Conocimiento</div>
+      </div>
+      <div class="timeline-item" data-tab="tep">
+        <div class="timeline-dot timeline-dot--tep">TEP</div>
+        <div class="timeline-label">Tecnologías del<br />Empoderamiento y la Participación</div>
+      </div>
+    </div>
+
+    <div class="tab-panels">
+      <div class="tab-panel active" id="panel-tic">
+        <div class="tab-panel-inner">
+          <div class="tab-text">
+            <h3>TIC — La base tecnológica</h3>
+            <p>Las TIC favorecen la comunicación y colaboración al eliminar barreras de tiempo y espacio, permitiendo que personas en distintos lugares interactúen en tiempo real mediante videollamadas, chats y plataformas colaborativas, donde pueden compartir y editar documentos de forma simultánea, potenciando así el trabajo en equipo de manera más eficiente.</p>
+            <p>En términos de comunicación y colaboración, su aporte es <strong>infraestructural</strong>: conectan a los miembros de la comunidad académica, hacen posible compartir archivos al instante y mantener contacto fuera del aula sin eso, ninguna forma de trabajo conjunto sería viable.</p>
+          </div>
+          <div class="tab-tools">
+            <span class="tool-badge">Correo institucional</span>
+            <span class="tool-badge">Páginas web</span>
+            <span class="tool-badge">Foros</span>
+            <span class="tool-badge">Google Drive</span>
+            <span class="tool-badge">Videollamadas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-tac">
+        <div class="tab-panel-inner">
+          <div class="tab-text">
+            <h3>TAC — La dimensión pedagógica</h3>
+            <p>Las TAC son el <strong>uso intencional de las TIC con fines de aprendizaje</strong>: el docente pasa de transmisor a <em>diseñador de experiencias</em> mediadas por tecnología. Como plantea Hernández-Sellés et al. (2023), lo determinante es la <em>actividad conjunta</em> que generan las herramientas, no las herramientas en sí.</p>
+            <p>Aquí la colaboración deja de ser casual y se vuelve <strong>intencional</strong>: el docente diseña actividades donde aprender con otros es parte del objetivo foros de análisis, co-evaluaciones y proyectos grupales en plataformas como Moodle o Classroom donde el diálogo es el método, no el medio.</p>
+          </div>
+          <div class="tab-tools">
+            <span class="tool-badge">Moodle / Classroom</span>
+            <span class="tool-badge">Kahoot / Quizlet</span>
+            <span class="tool-badge">Padlet</span>
+            <span class="tool-badge">Edpuzzle</span>
+            <span class="tool-badge">Mentimeter</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-tep">
+        <div class="tab-panel-inner">
+          <div class="tab-text">
+            <h3>TEP — La dimensión ciudadana</h3>
+            <p>Las TEP son el nivel más profundo: usar la tecnología para <strong>participar, expresarse y transformar el entorno</strong>. Impulsan la investigación colaborativa y el conocimiento abierto, llevando al estudiante de consumidor a <em>productor y agente de cambio</em> empoderamiento social y ciudadano (Herrera Barzallo et al., 2023).</p>
+            <p>La colaboración ya no ocurre solo dentro del aula: el estudiante se comunica y co-crea con comunidades reales fuera de la institución. Publicar en GitHub, contribuir a Wikipedia o participar en redes académicas abiertas son actos de <strong>colaboración ciudadana</strong> que trascienden lo académico.</p>
+          </div>
+          <div class="tab-tools">
+            <span class="tool-badge">ResearchGate</span>
+            <span class="tool-badge">Blogs académicos</span>
+            <span class="tool-badge">GitHub</span>
+            <span class="tool-badge">Wikipedia</span>
+            <span class="tool-badge">Redes abiertas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABLA COMPARATIVA -->
+    <div class="compare-table-wrap reveal">
+      <h3 class="compare-title">Comparativa rápida</h3>
+      <div class="compare-table">
+        <div class="ct-header">
+          <div>Dimensión</div><div class="tic-col">TIC</div><div class="tac-col">TAC</div><div class="tep-col">TEP</div>
+        </div>
+        <div class="ct-row">
+          <div>Enfoque principal</div><div>Información</div><div>Aprendizaje</div><div>Participación</div>
+        </div>
+        <div class="ct-row">
+          <div>Rol del docente</div><div>Transmisor</div><div>Mediador</div><div>Facilitador crítico</div>
+        </div>
+        <div class="ct-row">
+          <div>Rol del estudiante</div><div>Receptor</div><div>Aprendiz activo</div><div>Productor / ciudadano</div>
+        </div>
+        <div class="ct-row">
+          <div>Resultado esperado</div><div>Acceso a info</div><div>Comprensión</div><div>Transformación</div>
+        </div>
+        <div class="ct-row">
+          <div>Referente teórico</div><div>Santiago-Trujillo &amp; Garvich-Ormeño, 2024</div><div>Hernández-Sellés et al., 2023</div><div>Herrera Barzallo et al., 2023</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SECCIÓN 3: APLICACIÓN PRÁCTICA -->
+<section class="section section--white" id="aplicacion">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">03</span>
+      <h2 class="section-title">Aplicación Práctica:<br /><em>Tres casos de uso</em></h2>
+    </div>
+
+    <p class="section-intro section-intro--light">
+      Tres situaciones reales de la carrera CPCEI – UNL muestran cómo las TIC, TAC y TEP fortalecen la comunidad académica, recorriendo el uso operativo (TIC), la integración pedagógica (TAC) y la participación activa en la generación del conocimiento (TEP).
+    </p>
+
+    <!-- SELECTOR DE CASOS -->
+    <div class="case-tabs">
+      <button class="case-tab active" data-case="1">Caso 1<span>Elaboración de libros CPCEI</span></button>
+      <button class="case-tab" data-case="2">Caso 2<span>Congreso interinstitucional</span></button>
+      <button class="case-tab" data-case="3">Caso 3<span>Guías de inglés A1</span></button>
+    </div>
+
+    <div class="case-panels">
+
+      <!-- CASO 1 -->
+      <div class="case-panel case-wrapper active" id="case-1" data-case-panel="1">
+        <div class="case-badge">
+          Caso 1 &mdash; Trabajo colaborativo de docentes CPCEI – UNL para la elaboración de libros
+        </div>
+
+        <div class="case-scenario">
+          <h3>Situación planteada</h3>
+          <p>
+            En la carrera de <strong>Pedagogía de las Ciencias Experimentales Informática (CPCEI)</strong> de la Universidad Nacional de Loja, un grupo de docentes investigadores trabajó de manera continua en la elaboración de libros, capítulos y guías académicas sobre diversas temáticas. Se identificó la <strong>escasez de material bibliográfico contextualizado</strong> a la realidad educativa ecuatoriana sobre diversas temáticas, lo que dificultaba la enseñanza e investigación.
+          </p>
+        </div>
+
+        <div class="case-steps">
+          <div class="step" data-open="false">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Comunicación y redacción digital</h4>
+              <p><strong>Word + Google Drive + Google Meet</strong> para la escritura colaborativa de contenidos, almacenamiento y reuniones académicas virtuales.</p>
+              <span class="step-tag">TIC</span>
+              <div class="step-detail">
+                Estas herramientas digitales permitieron gestionar la información y la comunicación entre docentes investigadores y coordinadores académicos sin restricciones de horario o lugar.
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+
+          <div class="step" data-open="false">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Producción de recursos educativos</h4>
+              <p><strong>Zotero + Canva</strong> para la gestión de referencias bibliográficas y el diseño de esquemas e ilustraciones que fortalecen el aprendizaje.</p>
+              <span class="step-tag step-tag--tac">TAC</span>
+              <div class="step-detail">
+                El uso intencional de estas herramientas convirtió el trabajo en un proceso de <em>producción de conocimiento pedagógico</em>, orientado a fortalecer la formación de los estudiantes y aportar recursos para futuras investigaciones.
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+
+          <div class="step" data-open="false">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Difusión en repositorios abiertos</h4>
+              <p>Publicación de los materiales en los <strong>repositorios digitales institucionales de la UNL</strong> para su difusión abierta.</p>
+              <span class="step-tag step-tag--tep">TEP</span>
+              <div class="step-detail">
+                Al hacer los libros y guías accesibles en repositorios abiertos, los docentes pasaron de productores internos a <em>generadores y difusores activos del conocimiento</em>, promoviendo la producción científica dentro y fuera de la carrera (Herrera Barzallo et al., 2023).
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+        </div>
+
+        <div class="case-result reveal">
+          <div class="result-mark">&#9670;</div>
+          <div>
+            <strong>Resultado:</strong> Se logró la elaboración de libros y materiales académicos que fortalecen el aprendizaje de diversas áreas de conocimiento, convirtiéndose en apoyo clave para estudiantes e investigadores y promoviendo la producción científica dentro de la carrera.
+          </div>
+        </div>
+      </div>
+
+      <!-- CASO 2 -->
+      <div class="case-panel case-wrapper" id="case-2" data-case-panel="2">
+        <div class="case-badge">
+          Caso 2 &mdash; Apoyo académico de la carrera CPCEI – UNL en un congreso interinstitucional sobre innovación educativa y tecnología
+        </div>
+
+        <div class="case-scenario">
+          <h3>Situación planteada</h3>
+          <p>
+            Estudiantes y docentes de la carrera CPCEI de la UNL participaron como <strong>equipo de apoyo académico y revisión</strong> en un congreso interinstitucional sobre innovación educativa y tecnología, que involucró a una unidad educativa de nivel secundario, un instituto tecnológico, ponentes invitados y autoridades educativas. La <strong>coordinación entre múltiples instituciones</strong> generaba dificultades en la comunicación, la revisión de ponencias y la gestión de tiempos.
+          </p>
+        </div>
+
+        <div class="case-steps">
+          <div class="step" data-open="false">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Coordinación y gestión del evento</h4>
+              <p><strong>Zoom + Google Drive + Google Forms + WhatsApp + Correo institucional</strong> para reuniones interinstitucionales, almacenamiento de ponencias, registro de participantes y comunicación formal e inmediata.</p>
+              <span class="step-tag">TIC</span>
+              <div class="step-detail">
+                El conjunto de herramientas digitales permitió articular la comunicación y la logística entre instituciones con distintos horarios y responsabilidades, reduciendo las barreras organizativas del evento.
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+
+          <div class="step" data-open="false">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Intercambio y validación de conocimientos</h4>
+              <p><strong>Canva + Google Drive</strong> para el diseño de afiches y certificados, y la revisión colaborativa de ponencias y documentos académicos.</p>
+              <span class="step-tag step-tag--tac">TAC</span>
+              <div class="step-detail">
+                La tecnología fue el medio para <em>validar y enriquecer el conocimiento académico</em>: los estudiantes CPCEI asumieron el rol de revisores y acompañantes del proceso, no solo de transmisores de información (Hernández-Sellés et al., 2023).
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+
+          <div class="step" data-open="false">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Construcción colaborativa interinstitucional</h4>
+              <p>Participación activa de múltiples comunidades educativas —educación superior, secundaria y tecnológica— en la <strong>construcción y difusión colectiva del conocimiento</strong>.</p>
+              <span class="step-tag step-tag--tep">TEP</span>
+              <div class="step-detail">
+                El congreso generó un espacio de empoderamiento real: cada institución dejó de ser espectadora para convertirse en <em>agente activo del intercambio académico</em>, fortaleciendo la articulación interinstitucional y el conocimiento compartido (Herrera Barzallo et al., 2023).
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+        </div>
+
+        <div class="case-result reveal">
+          <div class="result-mark">&#9670;</div>
+          <div>
+            <strong>Resultado:</strong> El congreso se desarrolló de manera organizada gracias al trabajo conjunto entre instituciones y al apoyo académico de la carrera CPCEI, fortaleciendo la articulación interinstitucional y promoviendo el intercambio de conocimientos entre diferentes niveles educativos.
+          </div>
+        </div>
+      </div>
+
+      <!-- CASO 3 -->
+      <div class="case-panel case-wrapper" id="case-3" data-case-panel="3">
+        <div class="case-badge">
+          Caso 3 &mdash; Elaboración colaborativa de guías de estudio para el nivel A1 de inglés en la carrera CPCEI – UNL
+        </div>
+
+        <div class="case-scenario">
+          <h3>Situación planteada</h3>
+          <p>
+            Estudiantes de la carrera CPCEI de la UNL, junto con docentes del Instituto de Idiomas, desarrollaron de manera colaborativa <strong>guías de estudio para el nivel A1 de inglés</strong>. Muchos estudiantes presentaban dificultades para reforzar contenidos fuera del aula especialmente en gramática, vocabulario y comprensión lectora debido a la <strong>falta de material estructurado</strong>.
+          </p>
+        </div>
+
+        <div class="case-steps">
+          <div class="step" data-open="false">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Edición y comunicación digital</h4>
+              <p><strong>Google Docs + Google Drive + WhatsApp</strong> para la elaboración colaborativa de guías, el almacenamiento de materiales y la coordinación del trabajo en equipo.</p>
+              <span class="step-tag">TIC</span>
+              <div class="step-detail">
+                Estas herramientas digitales facilitaron la comunicación y la edición en tiempo real entre estudiantes, docentes del Instituto de Idiomas y el personal de revisión académica.
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+
+          <div class="step" data-open="false">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Creación de actividades interactivas</h4>
+              <p><strong>Lumi</strong> para el diseño de actividades interactivas que acompañaron las guías de estudio.</p>
+              <span class="step-tag step-tag--tac">TAC</span>
+              <div class="step-detail">
+                El uso de Lumi implicó una <em>intención pedagógica explícita</em>: las herramientas no solo distribuyeron información, sino que generaron experiencias de aprendizaje autónomo y colaborativo para reforzar el idioma fuera del aula (Curay Carrera, 2022).
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+
+          <div class="step" data-open="false">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Participación activa en la construcción de materiales</h4>
+              <p>Estudiantes y docentes asumieron el rol de <strong>co-autores de recursos educativos</strong>, distribuyendo las guías para beneficio de toda la comunidad académica.</p>
+              <span class="step-tag step-tag--tep">TEP</span>
+              <div class="step-detail">
+                Al pasar de consumidores a productores de materiales pedagógicos accesibles para sus pares, tanto estudiantes como docentes ejercieron un <em>empoderamiento real dentro de su comunidad académica</em> (Herrera Barzallo et al., 2023).
+              </div>
+            </div>
+            <div class="step-toggle">&#9660;</div>
+          </div>
+        </div>
+
+        <div class="case-result reveal">
+          <div class="result-mark">&#9670;</div>
+          <div>
+            <strong>Resultado:</strong> Se generaron guías de estudio que permitieron reforzar el aprendizaje del inglés de forma autónoma y colaborativa, mejorando el desempeño académico de los estudiantes y fortaleciendo un ambiente de aprendizaje accesible y continuo fuera del aula.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SECCIÓN 4: AMBIENTES DE APRENDIZAJE -->
+<section class="section section--cream" id="ambientes">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">04</span>
+      <h2 class="section-title">Gestión de<br /><em>Ambientes de Aprendizaje</em></h2>
+    </div>
+
+    <div class="ambient-intro">
+      <p>Un ambiente de aprendizaje es el conjunto de condiciones, interacciones y recursos que favorecen el aprendizaje. Vázquez Soto (2024) señala que la tecnología, integrada con claridad pedagógica, puede <strong>ampliar, enriquecer y transformar</strong> ese ambiente.</p>
+    </div>
+
+    <div class="ambient-grid">
+      <div class="ambient-card reveal">
+        <div class="ambient-icon">Espacio</div>
+        <h4>Rompe barreras espaciales</h4>
+        <p>Un LMS como Moodle convierte el aula en un espacio permanente y accesible: el aprendizaje ya no termina con la clase.</p>
+      </div>
+      <div class="ambient-card reveal">
+        <div class="ambient-icon">Feedback</div>
+        <h4>Retroalimentación continua</h4>
+        <p>Las plataformas digitales permiten retroalimentación inmediata: rúbricas automáticas y seguimiento del progreso individual y grupal.</p>
+      </div>
+      <div class="ambient-card reveal">
+        <div class="ambient-icon">Colaboración</div>
+        <h4>Aprendizaje colaborativo</h4>
+        <p>Herramientas como Padlet o Google Workspace permiten construir el conocimiento entre varios, no solo recibirlo de uno (Curay Carrera, 2022).</p>
+      </div>
+      <div class="ambient-card reveal">
+        <div class="ambient-icon">Inclusión</div>
+        <h4>Personalización e inclusión</h4>
+        <p>La tecnología adapta ritmos, formatos y recursos a cada estudiante, favoreciendo la inclusión y el aprendizaje diferenciado.</p>
+      </div>
+      <div class="ambient-card reveal">
+        <div class="ambient-icon">Datos</div>
+        <h4>Decisiones basadas en evidencia</h4>
+        <p>Las analíticas de aprendizaje permiten detectar dificultades a tiempo y ajustar la estrategia pedagógica con evidencia concreta.</p>
+      </div>
+      <div class="ambient-card reveal">
+        <div class="ambient-icon">Motivación</div>
+        <h4>Motivación y compromiso</h4>
+        <p>Gamificación, recursos multimedia y proyectos digitales mantienen al estudiante activo, motivado y con sentido de logro real.</p>
+      </div>
+    </div>
+
+    <!-- CONCLUSIÓN -->
+    <div class="conclusion">
+      <div class="conclusion-line"></div>
+      <h3>Conclusión</h3>
+      <p>
+        Las TIC no fortalecen automáticamente una comunidad académica: lo decisivo es la <strong>intención pedagógica</strong> con que se usan. La transición de TIC a TAC a TEP es un cambio de <em>mentalidad educativa</em> de transmitir a transformar y como sintetiza Hernández-Sellés et al. (2023), el aprendizaje ocurre en la práctica compartida que la tecnología, bien usada, hace posible.
+      </p>
+      <div class="conclusion-line"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SECCIÓN: EQUIPO Y DOCENTE -->
+<section class="section section--white" id="equipo">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-tag">05</span>
+      <h2 class="section-title">Equipo de<br /><em>elaboración</em></h2>
+    </div>
+
+    <!-- Docente -->
+    <div class="teacher-block">
+      <div class="teacher-label">Docente de la materia</div>
+      <div class="teacher-photo-wrap">
+        <img
+          src="foto-henry.png"
+          alt="Foto de Henry Paul Saraguro Calle"
+          class="author-photo"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="author-photo-placeholder" style="display:none;">
+          <span>H.S</span>
+          <p class="placeholder-hint">Reemplaza <code>foto-henry.jpg</code></p>
+        </div>
+      </div>
+      <div class="teacher-name">Lic. Henry Paul Saraguro Calle, Mgtr.</div>
+      <div class="teacher-subject">Gestión de Tecnología Educativa &nbsp;&middot;&nbsp; Universidad Nacional de Loja &nbsp;&middot;&nbsp; 2026</div>
+    </div>
+
+    <!-- Autores -->
+    <div class="section-header" style="margin-top: 56px; margin-bottom: 40px;">
+      <span class="section-tag">&#42;</span>
+      <h2 class="section-title"><em>Autores</em></h2>
+    </div>
+
+    <div class="authors-grid">
+
+      <!-- Izquierda: Jordy -->
+      <div class="author-card">
+        <div class="author-photo-wrap">
+          <img src="foto-jordy.png" alt="Foto de Jordy Patricio Pacheco Naula" class="author-photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="author-photo-placeholder" style="display:none;">
+            <span>J.P</span>
+            <p class="placeholder-hint">Reemplaza <code>foto-jordy.jpg</code></p>
+          </div>
+        </div>
+        <div class="author-info">
+          <h3>Jordy Patricio<br />Pacheco Naula</h3>
+          <p>Estudiante de la carrera de Pedagogía de las Ciencias Experimentales - Informática</p>
+        </div>
+      </div>
+
+      <!-- Centro: Ronaldo -->
+      <div class="author-card">
+        <div class="author-photo-wrap">
+          <img src="foto-ronaldo.png" alt="Foto de Ronaldo Lenin Piedra Vega" class="author-photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="author-photo-placeholder" style="display:none;">
+            <span>R.P</span>
+            <p class="placeholder-hint">Reemplaza <code>foto-ronaldo.jpg</code></p>
+          </div>
+        </div>
+        <div class="author-info">
+          <h3>Ronaldo Lenin<br />Piedra Vega</h3>
+          <p>Estudiante de la carrera de Pedagogía de las Ciencias Experimentales - Informática</p>
+        </div>
+      </div>
+
+      <!-- Derecha: Carlos -->
+      <div class="author-card">
+        <div class="author-photo-wrap">
+          <img src="foto-carlos.png" alt="Foto de Carlos Ruben Guadalima Placencia" class="author-photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="author-photo-placeholder" style="display:none;">
+            <span>C.G</span>
+            <p class="placeholder-hint">Reemplaza <code>foto-carlos.jpg</code></p>
+          </div>
+        </div>
+        <div class="author-info">
+          <h3>Carlos Ruben<br />Guadalima Placencia</h3>
+          <p>Estudiante de la carrera de Pedagogía de las Ciencias Experimentales - Informática</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN: REFERENCIAS -->
+<section class="section section--cream" id="referencias">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">06</span>
+      <h2 class="section-title">Referencias<br /><em>bibliográficas</em></h2>
+    </div>
+    <ul class="ref-list">
+      <li>Curay Carrera, P. A. (2022). El aprendizaje colaborativo: una respuesta para la enseñanza con herramientas virtuales. <em>Revista EDUCARE – UPEL-IPB – Segunda Nueva Etapa 2.0,</em> <em>26</em>(3), 269–283. <a href="https://doi.org/10.46498/reduipb.v26i3.1805" target="_blank" rel="noopener">https://doi.org/10.46498/reduipb.v26i3.1805</a></li>
+      <li>Hernández-Sellés, N., Muñoz-Carril, P. C., y González-Sanmamed, M. (2023). Roles del docente universitario en procesos de aprendizaje colaborativo en entornos virtuales. <em>RIED. Revista Iberoamericana de Educación a Distancia,</em> <em>26</em>(1), 39–58. <a href="https://doi.org/10.5944/ried.26.1.34031" target="_blank" rel="noopener">https://doi.org/10.5944/ried.26.1.34031</a></li>
+      <li>Herrera Barzallo, J. G., Jaramillo-Mediavilla, K. M., Aguinda Tanguila, A. A., Jaramillo-Mediavilla, L., y López Velasco, J. E. (2023). Las TIC, TAC y TEP en educación: un análisis de actualidad y expectativas postpandemia. <em>Ciencia Latina Revista Científica Multidisciplinar,</em> <em>7</em>(5), 8939–8963. <a href="https://doi.org/10.37811/cl_rcm.v7i5.8463" target="_blank" rel="noopener">https://doi.org/10.37811/cl_rcm.v7i5.8463</a></li>
+      <li>Santiago-Trujillo, Y., y Garvich-Ormeño, R. (2024). Competencias digitales e integración de las TIC en el proceso de enseñanza-aprendizaje. <em>Revista Tecnológica-Educativa Docentes 2.0,</em> <em>17</em>(1), 50–65. <a href="https://doi.org/10.37843/rted.v17i1.405" target="_blank" rel="noopener">https://doi.org/10.37843/rted.v17i1.405</a></li>
+      <li>Vázquez Soto, S. M. (2024). Ambientes de aprendizaje como una herramienta didáctica. <em>Revista Electrónica Sobre Cuerpos Académicos y Grupos de Investigación,</em> <em>11</em>(22), 42–48. <a href="https://doi.org/10.23913/cagi.v11i22.327" target="_blank" rel="noopener">https://doi.org/10.23913/cagi.v11i22.327</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-title">Tecnología &amp; Aprendizaje</p>
+      <p class="footer-sub">Universidad Nacional de Loja &nbsp;&middot;&nbsp; Pedagogía de las Ciencias Experimentales - Informática &nbsp;&middot;&nbsp; 2026</p>
+    </div>
+    <div class="footer-right">
+      <p>Gestión de Tecnología Educativa</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
